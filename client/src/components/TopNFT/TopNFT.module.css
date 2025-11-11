@@ -1,0 +1,199 @@
+.topNFT_section {
+    width: 100%;
+    max-width: 120rem;
+    margin: 0 auto;
+    background-color: #F1F1F1;
+    padding-bottom: 3rem;
+    overflow: hidden;
+}
+
+.topNFT_title {
+    text-align: center;
+    font-size: 3rem;
+    font-family: var(--font-secondary);
+    font-weight: 600;
+    color: #c5c5c5;
+    padding: 3rem 1rem 0 1rem;
+    margin-bottom: 3rem;
+}
+
+.slider_container {
+    position: relative;
+}
+
+.swiper_container {
+    padding: 2rem 1rem;
+    display: grid;
+    grid-template-columns: auto;
+
+}
+
+.swiper_slide {
+    max-width: 17.5rem;
+    height: auto;
+    padding: 1rem 0;
+}
+
+.slide {
+    width: 100%;
+    min-height: 3.5rem;
+    background-color: var(--light-color);
+    border-radius: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem 1rem 1.5rem 1rem;
+    transition: all 0.3s ease;
+    position: relative;
+    cursor: pointer;
+}
+
+.slide:hover {
+    transform: translateY(-0.06rem);
+    box-shadow: 0 0.19rem 1.25rem rgba(0, 0, 0, 0.12);
+}
+
+.slide_image {
+    width: 100%;
+    object-fit: cover;
+    border-radius: 1rem;
+}
+
+.slide_content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex-grow: 1;
+    gap: 1.5rem;
+}
+
+.slide_name {
+    font-size: 1.25rem;
+    font-family: var(--font-secondary);
+    padding-left: 0.2rem;
+    font-weight: 600;
+    color: var(--main-color);
+    margin: 0;
+}
+
+.cta_block {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.nft_block {
+    display: flex;
+    align-items: center;
+    gap: 0.1rem;
+    font-weight: 300;
+    color: var(--main-color);
+}
+
+.nft_block img {
+    width: 1.1rem;
+    height: 1.1rem;
+}
+
+.nft_btn {
+    background: var(--main-color);
+    font-family: var(--font-primary);
+    color: var(--light-color);
+    border: none;
+    padding: 0.7rem 1rem;
+    border-radius: 0.5rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 0.8rem;
+    white-space: nowrap;
+}
+
+.nft_btn:hover {
+    transform: scale(1.02);
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 3rem;
+    background: var(--light-color);
+    border-radius: 1rem;
+    padding: 0.5rem 1rem;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.nav_button {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    padding: 0.5rem 1rem;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    color: var(--main-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.nav_button:hover {
+    transform: scale(1.1);
+    color: #5d5c5c;
+}
+
+.nav_divider {
+    width: 0.06rem;
+    height: 1.88rem;
+    background-color: #e1e1e1;
+    margin: 0 0.5rem;
+}
+
+.swiper-slide {
+    transition: transform 0.3s ease;
+}
+
+.swiper-slide:hover {
+    transform: scale(1.02);
+}
+
+
+@media (max-width: 48rem) {
+    .topNFT_title {
+        max-width: 30rem;
+        margin: 0 auto;
+        margin-bottom: 2rem;
+    }
+
+    .swiper_container {
+        padding: 1rem 0.31rem;
+    }
+
+}
+
+@media (max-width: 30rem) {
+    .topNFT_title {
+        font-size: 2.5rem;
+    }
+
+    .navigation {
+        padding: 0.5rem 1rem;
+    }
+
+    .slide {
+        margin-left: 1rem;
+    }
+}
+
+@media (max-width: 24.38rem) {
+    .topNFT_title {
+        font-size: 2rem;
+    }
+}
