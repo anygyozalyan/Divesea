@@ -9,7 +9,6 @@ import 'swiper/css/free-mode';
 import styles from './TopNFT.module.css';
 import ethereum from '../../assets/nft/ethereum.png';
 
-
 import nft1 from '../../assets/nft/nft_1.png';
 import nft2 from '../../assets/nft/nft_2.png';
 import nft3 from '../../assets/nft/nft_3.png';

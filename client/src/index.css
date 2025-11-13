@@ -20,6 +20,7 @@ body {
 :root {
   --main-color: #141416;
   --text-color: #676767;
+  --grey-color: #93989A;
   --light-color: #FFFFFF;
   --main-light-color: rgba(28, 29, 32, 0.08);
   --fill-color: #EDEDED;
