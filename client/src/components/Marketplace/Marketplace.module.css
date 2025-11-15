@@ -1,0 +1,209 @@
+.marketplace_container {
+    width: 100%;
+    padding: 3rem 0;
+}
+
+.marketplace_title {
+    text-align: center;
+    font-family: var(--font-secondary);
+    color: var(--main-color);
+    font-size: 3rem;
+}
+
+.filter_container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 2.5rem;
+    padding: 0 1rem;
+}
+
+.filter {
+    border: 0.1rem solid var(--main-color);
+    font-family: var(--font-primary);
+    border-radius: 0.8rem;
+    color: var(--main-color);
+    font-weight: 500;
+    outline: none;
+    background: transparent;
+    padding: 0.3rem 1rem;
+    height: 3rem;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.3rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.filter:hover {
+    background-color: var(--main-light-color);
+}
+
+.filter.active {
+    background-color: var(--main-light-color);
+    box-shadow: 0 0 0.7rem rgba(21, 21, 21, 0.46);
+}
+
+.filter img {
+    width: 1.3rem;
+    height: 1.3rem;
+}
+
+.nft_container {
+    margin-top: 3rem;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(12.5rem, 1fr));
+    gap: 1.5rem;
+}
+
+.nft_container .nft_block {
+    width: 100%;
+    padding: 1rem 1rem 2rem 1rem;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--light-color);
+    border-radius: 2rem;
+    cursor: pointer;
+}
+
+.nft_container .nft_block:hover {
+    transform: translateY(-0.06rem);
+    box-shadow: 0 0.19rem 1.25rem rgba(0, 0, 0, 0.12);
+}
+
+
+.footer_block {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding: 0 0.5rem;
+    font-family: var(--font-primary);
+}
+
+.footer_block .bid {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+
+}
+
+.nft_name {
+    font-size: 1.4rem;
+    font-family: var(--font-secondary);
+    color: var(--main-color);
+    font-weight: 600;
+    padding: 1rem 0.5rem;
+}
+
+.nft_image {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    aspect-ratio: 1 / 1;
+}
+
+.current_bid {
+    font-size: 0.8rem;
+    color: var(--grey-color);
+}
+
+.bid_value {
+    margin-top: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.2rem;
+}
+
+.bid_value img {
+    height: 1.1rem;
+}
+
+.bid_number {
+    font-weight: 600;
+}
+
+.placeBid_btn {
+    padding: 1rem;
+    font-size: 0.8rem;
+    background-color: var(--main-color);
+    border-radius: 0.8rem;
+    border: none;
+    text-transform: uppercase;
+    color: var(--light-color);
+    text-align: center;
+    cursor: pointer;
+}
+
+.placeBid_btn:hover {
+    transform: translateY(-0.06rem);
+}
+
+.explore_btn {
+    display: flex;
+    align-items: center;
+    font-weight: 500;
+    gap: 0.3rem;
+    justify-content: flex-end;
+    margin-top: 3rem;
+    color: var(--grey-color);
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.explore_btn:hover {
+    color: var(--main-color);
+}
+
+@media(max-width: 64rem) {
+    .nft_container {
+        grid-template-columns: repeat(3, minmax(12.5rem, 1fr));
+    }
+}
+
+@media(max-width: 48rem) {
+    .nft_container {
+        grid-template-columns: repeat(2, minmax(12.5rem, 1fr));
+    }
+
+    .marketplace_title {
+        font-size: 2rem;
+    }
+}
+
+@media(max-width: 33.1rem) {
+    .nft_container {
+        grid-template-columns: repeat(1, minmax(12.5rem, 1fr));
+    }
+
+    .nft_image {
+        aspect-ratio: 3 / 3;
+    }
+
+}
+
+@media(max-width: 30rem) {
+    .marketplace_container {
+        padding-top: 1rem;
+    }
+
+    .marketplace_title {
+        padding: 0 1rem;
+        line-height: 1.2;
+    }
+
+    .filter_container {
+        flex-direction: column;
+    }
+
+    .filter {
+        width: 100%;
+    }
+
+    .explore_btn {
+        justify-content: center;
+        margin-top: 2rem;
+    }
+}
