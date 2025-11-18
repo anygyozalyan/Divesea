@@ -18,9 +18,11 @@ const TopCollection = () => {
             <Table data={visibleData} />
 
             {isHome && (
-                <Link to='/stats' className={styles.explore_btn}>
-                    Explore All <FiArrowRight />
-                </Link>
+                <div className={styles.explore_wrapper}>
+                    <Link to="/discover" className={styles.explore_btn}>
+                        Explore All <FiArrowRight />
+                    </Link>
+                </div>
             )}
         </div>
     )

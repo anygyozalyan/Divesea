@@ -1,0 +1,112 @@
+.community_container {
+    margin-top: 3rem;
+}
+
+.community_block {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.community_block img {
+    width: 80%;
+    height: auto;
+    object-fit: contain;
+}
+
+.community_content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    max-width: 30rem;
+    align-items: center;
+    text-align: center;
+    padding: 0 1rem;
+}
+
+.community_titleBlock {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.community_titleBlock span {
+    color: var(--main-color);
+    font-family: var(--font-secondary);
+    font-weight: 600;
+    font-size: 4rem;
+    line-height: 1;
+}
+
+.community_titleBlock .grey_text {
+    color: var(--grey-color);
+}
+
+.community_text {
+    color: var(--text-color);
+    font-family: var(--font-primary);
+    line-height: 1.5;
+}
+
+.join_button {
+    padding: 1rem;
+    color: var(--light-color);
+    font-family: var(--font-primary);
+    background-color: var(--main-color);
+    border: none;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.join_button:hover {
+    background-color: var(--grey-color);
+    color: var(--main-color);
+}
+
+@media(max-width: 48rem) {
+    .community_block img {
+        width: 100%;
+    }
+
+    .community_titleBlock span {
+        font-size: 3rem;
+    }
+}
+
+@media (max-width: 35rem) {
+    .community_container {
+        margin-top: 1rem;
+    }
+
+    .community_content {
+        width: 20rem;
+        gap: 1.2rem;
+    }
+
+    .community_titleBlock span {
+        font-size: 2rem;
+    }
+
+    .community_text {
+        font-size: 0.9rem;
+    }
+
+    .join_button {
+        padding: 0.8rem;
+        font-size: 0.8rem;
+    }
+}
+
+@media (max-width: 29rem) {
+    .community_block img {
+        opacity: 0.4;
+    }
+}

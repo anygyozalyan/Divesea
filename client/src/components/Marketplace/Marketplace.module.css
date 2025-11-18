@@ -141,15 +141,18 @@
     transform: translateY(-0.06rem);
 }
 
-.explore_btn {
-    display: flex;
-    align-items: center;
-    font-weight: 500;
-    gap: 0.3rem;
-    justify-content: flex-end;
+.explore_wrapper {
     margin-top: 3rem;
-    color: var(--grey-color);
+    display: flex;
+    justify-content: flex-end;
+}
+
+.explore_btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
     cursor: pointer;
+    color: var(--grey-color);
     transition: color 0.3s ease;
 }
 
@@ -202,7 +205,7 @@
         width: 100%;
     }
 
-    .explore_btn {
+    .explore_wrapper {
         justify-content: center;
         margin-top: 2rem;
     }

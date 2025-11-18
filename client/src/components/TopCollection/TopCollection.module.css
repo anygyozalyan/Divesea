@@ -108,21 +108,26 @@
     display: none;
 }
 
-.explore_btn {
-    display: flex;
-    align-items: center;
-    font-weight: 500;
-    gap: 0.3rem;
-    justify-content: flex-end;
+.explore_wrapper {
     margin-top: 3rem;
-    color: var(--grey-color);
+    display: flex;
+    justify-content: flex-end;
+}
+
+.explore_btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
     cursor: pointer;
+    color: var(--grey-color);
     transition: color 0.3s ease;
 }
 
 .explore_btn:hover {
     color: var(--main-color);
 }
+
+
 
 @media (max-width: 48rem) {
     .topCollection_container {
@@ -154,8 +159,8 @@
 }
 
 @media (max-width: 30rem) {
-    .explore_btn {
-        justify-content: center;
+    .explore_wrapper {
         margin-top: 2rem;
+        justify-content: center;
     }
 }
