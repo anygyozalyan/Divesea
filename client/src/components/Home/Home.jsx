@@ -2,6 +2,7 @@ import styles from './Home.module.css'
 import TopCollection from '../TopCollection/TopCollection'
 import Marketplace from '../Marketplace/Marketplace'
 import JoinCommunity from './JoinCommunity'
+import Accordion from '../Accordion/Accordion'
 
 const Home = () => {
     return (
@@ -9,6 +10,7 @@ const Home = () => {
             <TopCollection />
             <Marketplace />
             <JoinCommunity />
+            <Accordion />
         </section>
     )
 }
