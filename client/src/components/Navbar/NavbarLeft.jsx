@@ -1,7 +1,7 @@
 import styles from './Navbar.module.css'
 import { NavLink, Link } from 'react-router-dom'
-import logo from '../../assets/Logo.png'
-import logoText from '../../assets/textLogo.png'
+import logo from '../../assets/logo.svg'
+import logoText from '../../assets/text-logo.svg'
 
 const NavbarLeft = ({ links }) => {
     return (
