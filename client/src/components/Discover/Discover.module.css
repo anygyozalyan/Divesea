@@ -1,0 +1,49 @@
+.discover_section {
+    margin-bottom: 5rem;
+}
+
+.seeMore_wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1rem;
+}
+
+.seeMore_wrapper .seeMore_btn {
+    padding: 0.7rem 1.3rem;
+    border-radius: 1rem;
+    background-color: transparent;
+    font-family: var(--font-primary);
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.seeMore_wrapper .seeMore_btn:hover {
+    transform: translateY(-.1rem);
+}
+
+.spinner {
+    width: 2rem;
+    height: 2rem;
+    border: 0.3rem solid #ccc;
+    border-top: 0.3rem solid #333;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+@media(max-width:32rem) {
+    .seeMore_wrapper {
+        margin-top: 0;
+    }
+}

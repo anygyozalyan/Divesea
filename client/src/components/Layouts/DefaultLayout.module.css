@@ -1,4 +1,11 @@
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
 .defaultLayout_container {
+    flex: 1;
     width: 100%;
     max-width: 85rem;
     margin: 0 auto;

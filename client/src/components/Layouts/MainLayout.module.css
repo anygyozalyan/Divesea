@@ -1,6 +1,13 @@
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
 .mainLayout_container {
     width: 100%;
     max-width: 85rem;
     margin: 0 auto;
     padding: 0 1rem;
+    flex: 1;
 }

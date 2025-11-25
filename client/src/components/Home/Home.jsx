@@ -8,7 +8,7 @@ const Home = () => {
     return (
         <section className={styles.Home_section}>
             <TopCollection />
-            <Marketplace />
+            <Marketplace showAll={false} showExploreButton={true} />
             <JoinCommunity />
             <Accordion />
         </section>

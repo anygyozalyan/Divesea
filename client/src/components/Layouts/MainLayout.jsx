@@ -7,7 +7,7 @@ import Footer from '../Footer/Footer';
 
 const MainLayout = () => {
     return (
-        <>
+        <div className={styles.wrapper}>
             <Navbar />
             <Hero />
             <TopNFT />
@@ -15,7 +15,7 @@ const MainLayout = () => {
                 <Outlet />
             </main>
             <Footer />
-        </>
+        </div>
     );
 };
 

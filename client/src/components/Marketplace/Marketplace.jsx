@@ -9,7 +9,7 @@ import { marketplaceData, ethereumIcon } from './marketplaceData'
 import { FiArrowRight } from "react-icons/fi"
 
 
-const Marketplace = () => {
+const Marketplace = ({ showAll = false, showExploreButton = false, visibleCount, lastLoadedCount = 0 }) => {
     const [activeFiler, setActiveFilter] = useState(false)
     const [windowWidth, setWindowWidth] = useState(window.innerWidth)
 
@@ -19,25 +19,20 @@ const Marketplace = () => {
         return () => window.removeEventListener('resize', handleResize)
     }, [])
 
-    const location = useLocation()
-    const isHome = location.pathname === '/'
+    let visibleData = marketplaceData.slice(0, visibleCount)
 
-    let visibleData
 
-    if (isHome) {
+    if (visibleCount) {
+        visibleData = marketplaceData.slice(0, visibleCount)
+    } else if (showAll) {
+        visibleData = marketplaceData
+    } else {
         if (windowWidth <= 530) {
             visibleData = marketplaceData.slice(0, 4)
         } else {
             visibleData = marketplaceData.slice(0, 8)
         }
-    } else {
-        visibleData = marketplaceData
     }
-
-    const handleActiveFilter = (filter) => {
-        setActiveFilter(filter)
-    }
-
     const filters = [
         { name: 'All', icon: null },
         { name: 'Category', icon: list },
@@ -61,8 +56,11 @@ const Marketplace = () => {
             </div>
 
             <div className={styles.nft_container}>
-                {visibleData.map(({ id, img, name, currentBid }) => (
-                    <div key={id} className={styles.nft_block}>
+                {visibleData.map(({ id, img, name, currentBid }, index) => (
+                    <div
+                        key={id}
+                        className={`${styles.nft_block} ${index >= lastLoadedCount ? styles.fadeIn : ''}`}
+                    >
                         <img className={styles.nft_image} src={img} alt={name} />
                         <p className={styles.nft_name}>{name}</p>
                         <div className={styles.footer_block}>
@@ -73,15 +71,13 @@ const Marketplace = () => {
                                     <span className={styles.bid_number}>{currentBid}</span>
                                 </div>
                             </div>
-                            <button className={styles.placeBid_btn}>
-                                place bid
-                            </button>
+                            <button className={styles.placeBid_btn}>place bid</button>
                         </div>
                     </div>
                 ))}
             </div>
 
-            {isHome && (
+            {showExploreButton && (
                 <div className={styles.explore_wrapper}>
                     <Link to="/discover" className={styles.explore_btn}>
                         Explore All <FiArrowRight />
