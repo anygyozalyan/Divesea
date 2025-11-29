@@ -2,6 +2,7 @@ import styles from './Navbar.module.css'
 import NavbarLeft from './NavbarLeft';
 import NavbarRight from './NavbarRight';
 
+
 const Navbar = () => {
 
     const links = [

@@ -127,7 +127,61 @@
     color: var(--main-color);
 }
 
+.showMore_wrapper {
+    margin-top: 3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
 
+.showMore_btn {
+    padding: 0.7rem 1.3rem;
+    border-radius: 1rem;
+    background-color: transparent;
+    font-family: var(--font-primary);
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.showMore_btn:hover {
+    transform: translateY(-.1rem);
+}
+
+.fade_wrapper {
+    animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(0.3rem);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.spinner {
+    width: 2rem;
+    height: 2rem;
+    border: 0.3rem solid #ccc;
+    border-top: 0.3rem solid #333;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
 
 @media (max-width: 48rem) {
     .topCollection_container {

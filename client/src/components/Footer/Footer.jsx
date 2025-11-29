@@ -18,16 +18,16 @@ const Footer = () => {
 
                     <ul className={styles.footer__links}>
                         <li className={styles.link}>
-                            <Link to="/privacy-policy">Privacy Policy</Link>
+                            <Link to="">Privacy Policy</Link>
                         </li>
                         <li className={styles.link}>
-                            <Link to="/terms-conditions">Term & Conditions</Link>
+                            <Link to="">Term & Conditions</Link>
                         </li>
                         <li className={styles.link}>
-                            <Link to="/about-us">About Us</Link>
+                            <Link to="">About Us</Link>
                         </li>
                         <li className={styles.link}>
-                            <Link to="/contact">Contact</Link>
+                            <Link to="">Contact</Link>
                         </li>
                     </ul>
 
@@ -36,7 +36,7 @@ const Footer = () => {
                 <hr />
 
                 <div className={styles.container__footer}>
-                    <span className={styles.right__text}>© 2023 EATLY All Rights Reserved.</span>
+                    <span className={styles.right__text}>© 2025 All Rights Reserved.</span>
                 </div>
 
             </div>

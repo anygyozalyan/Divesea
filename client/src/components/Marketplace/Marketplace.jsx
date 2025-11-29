@@ -1,6 +1,5 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { useLocation } from 'react-router-dom'
 import { useEffect } from 'react'
 import styles from './Marketplace.module.css'
 import list from '../../assets/icons/List.png'
@@ -45,7 +44,7 @@ const Marketplace = ({ showAll = false, showExploreButton = false, visibleCount,
 
             <div className={styles.filter_container}>
                 {filters.map(({ name, icon }) => (
-                    <button onClick={() => handleActiveFilter(name)} key={name}
+                    <button onClick={() => setActiveFilter(name)} key={name}
                         className={`${styles.filter} ${activeFiler === name ? styles.active : ''}`} >
                         {icon && (
                             <img src={icon} alt={`${name} icon`} />
